@@ -1,0 +1,53 @@
+// CSS Variables for RAG CRM Design System
+
+:root {
+  // Brand Colors
+  --crm-primary: #2563eb;
+  --crm-primary-hover: #1d4ed8;
+  --crm-primary-light: #eff6ff;
+
+  // Semantic Colors
+  --crm-success: #10b981;
+  --crm-warning: #f59e0b;
+  --crm-danger: #ef4444;
+  --crm-info: #3b82f6;
+
+  // Text Colors
+  --crm-text-primary: #111827;
+  --crm-text-regular: #374151;
+  --crm-text-secondary: #6b7280;
+  --crm-text-disabled: #9ca3af;
+  
+  // Backgrounds & Borders
+  --crm-bg-base: #f9fafb;
+  --crm-bg-surface: #ffffff;
+  --crm-bg-surface-hover: #f3f4f6;
+  --crm-border-color: #e5e7eb;
+  --crm-border-color-light: #f3f4f6;
+
+  // Radius
+  --crm-radius-sm: 6px;
+  --crm-radius-base: 10px;
+  --crm-radius-lg: 12px;
+  --crm-radius-full: 9999px;
+
+  // Shadows
+  --crm-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --crm-shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --crm-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  // Spacing
+  --crm-space-2: 8px;
+  --crm-space-3: 12px;
+  --crm-space-4: 16px;
+  --crm-space-6: 24px;
+  --crm-space-8: 32px;
+
+  // Fonts
+  --crm-font-family: 'Inter', 'Roboto', sans-serif;
+  --crm-font-size-sm: 13px;
+  --crm-font-size-base: 14px;
+  --crm-font-size-md: 16px;
+  --crm-font-size-lg: 18px;
+  --crm-font-size-xl: 20px;
+}

@@ -1,0 +1,80 @@
+@use 'tokens' as *;
+
+// Element Plus Overrides
+:root {
+  --el-color-primary: var(--crm-primary);
+  --el-color-primary-light-3: #60a5fa;
+  --el-color-primary-light-5: #93c5fd;
+  --el-color-primary-light-7: #bfdbfe;
+  --el-color-primary-light-8: #dbeafe;
+  --el-color-primary-light-9: var(--crm-primary-light);
+  
+  --el-color-success: var(--crm-success);
+  --el-color-warning: var(--crm-warning);
+  --el-color-danger: var(--crm-danger);
+  --el-color-info: var(--crm-info);
+
+  --el-text-color-primary: var(--crm-text-primary);
+  --el-text-color-regular: var(--crm-text-regular);
+  --el-text-color-secondary: var(--crm-text-secondary);
+  --el-text-color-placeholder: var(--crm-text-disabled);
+
+  --el-border-color: var(--crm-border-color);
+  --el-border-color-light: var(--crm-border-color-light);
+  --el-border-color-lighter: #f9fafb;
+
+  --el-bg-color: var(--crm-bg-surface);
+  --el-bg-color-page: var(--crm-bg-base);
+
+  --el-border-radius-base: var(--crm-radius-base);
+  --el-border-radius-small: var(--crm-radius-sm);
+  --el-border-radius-round: var(--crm-radius-full);
+  --el-border-radius-circle: 100%;
+
+  --el-box-shadow: var(--crm-shadow-base);
+  --el-box-shadow-light: var(--crm-shadow-sm);
+
+  --el-font-family: var(--crm-font-family);
+  --el-font-size-base: var(--crm-font-size-base);
+}
+
+// Global Element UI Tweaks
+.el-button {
+  font-weight: 500;
+  border-radius: var(--crm-radius-sm);
+}
+
+.el-button--large {
+  height: 46px;
+  border-radius: var(--crm-radius-base);
+}
+
+.el-input__wrapper {
+  border-radius: var(--crm-radius-sm);
+  box-shadow: 0 0 0 1px var(--crm-border-color) inset !important;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--crm-primary) inset !important;
+}
+
+.el-card {
+  border-radius: var(--crm-radius-lg);
+  border: 1px solid var(--crm-border-color);
+  box-shadow: var(--crm-shadow-sm);
+  
+  .el-card__header {
+    border-bottom: 1px solid var(--crm-border-color-light);
+    padding: var(--crm-space-4) var(--crm-space-6);
+  }
+}
+
+.el-dialog {
+  border-radius: var(--crm-radius-lg);
+}
+
+.el-table {
+  --el-table-header-bg-color: var(--crm-bg-base);
+  --el-table-header-text-color: var(--crm-text-secondary);
+  font-size: var(--crm-font-size-sm);
+}
